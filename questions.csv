@@ -241,6 +241,7 @@ IPv6 prefix for link-local unicast?, FE80::/10, The IPv6 prefix for link-local u
 An important value stored on an Authoritative DNS server that informs the non-Authoritative ones?, TTL, Time to Live (TTL) is an important value stored on an authoritative DNS server that informs non-authoritative DNS servers how long to cache a DNS record before querying the authoritative server again; it helps reduce DNS query traffic and improve response times.
 Acronym associated with digitally signing DNS responses?, DNSSEC,DNS Security Extensions (DNSSEC) is a suite of specifications that adds security to the Domain Name System (DNS) by enabling the authentication of DNS responses; it uses digital signatures to verify the integrity and authenticity of DNS data.
 Protocol/Port used by DoT?, TCP/853, DNS over TLS (DoT) uses TCP port 853 to encrypt DNS queries and responses; it provides privacy and security by preventing eavesdropping and tampering with DNS traffic. Can also use TCP/443 if DoH (DNS over HTTPS) is used instead of DoT.
+What information comes at the top of a DNS 'forward lookup' config file?, SOA, Start of Authority (SOA) record is the first record in a DNS zone file; it contains essential information about the zone; including the primary name server; the email of the domain administrator; the domain serial number; and timers for refreshing and retrying zone transfers.
 
 
 
