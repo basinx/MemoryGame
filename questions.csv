@@ -242,6 +242,8 @@ An important value stored on an Authoritative DNS server that informs the non-Au
 Acronym associated with digitally signing DNS responses?, DNSSEC,DNS Security Extensions (DNSSEC) is a suite of specifications that adds security to the Domain Name System (DNS) by enabling the authentication of DNS responses; it uses digital signatures to verify the integrity and authenticity of DNS data.
 Protocol/Port used by DoT?, TCP/853, DNS over TLS (DoT) uses TCP port 853 to encrypt DNS queries and responses; it provides privacy and security by preventing eavesdropping and tampering with DNS traffic. Can also use TCP/443 if DoH (DNS over HTTPS) is used instead of DoT.
 What information comes at the top of a DNS 'forward lookup' config file?, SOA, Start of Authority (SOA) record is the first record in a DNS zone file; it contains essential information about the zone; including the primary name server; the email of the domain administrator; the domain serial number; and timers for refreshing and retrying zone transfers.
+An alias record in DNS that points to another domain name instead of an IP address is called?, CNAME, A Canonical Name (CNAME) record in DNS is an alias that points to another domain name; it allows multiple domain names to resolve to the same IP address by referencing the canonical name; commonly used for subdomains and service aliases.
+What type of DNS record/specific name tells which servers are allowed to send mail on our behalf?, TXT/SPF, TXT records can contain various types of information; one common use is for Sender Policy Framework (SPF) records; which specify which mail servers are authorized to send email on behalf of a domain; helping to prevent email spoofing and phishing.
 
 
 
