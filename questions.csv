@@ -246,6 +246,7 @@ An alias record in DNS that points to another domain name instead of an IP addre
 What type of DNS record/specific name tells which servers are allowed to send mail on our behalf?, TXT/SPF, TXT records can contain various types of information; one common use is for Sender Policy Framework (SPF) records; which specify which mail servers are authorized to send email on behalf of a domain; helping to prevent email spoofing and phishing.
 Where would the public key for digitally signing outgoing mail be stored in DNS records (?/?), TXT/DKIM, The public key for digitally signing outgoing mail is stored in DNS records as a TXT record; specifically for DomainKeys Identified Mail (DKIM); it allows receiving mail servers to verify the authenticity of the email and ensure it has not been tampered with during transit.
 What kind of a DNS record is used for reverse lookups?, PTR, A Pointer (PTR) record is used for reverse DNS lookups; it maps an IP address to a domain name; allowing systems to determine the hostname associated with a given IP address; commonly used for email server verification and network troubleshooting. IP is shown in reverse.
+If you need time accuracy down to the nanosecond what might you use (acronym)?, PTP, Precision Time Protocol (PTP) is a protocol used to synchronize clocks throughout a computer network; it provides high accuracy time synchronization down to the nanosecond level; commonly used in applications requiring precise timing such as telecommunications and industrial automation.
 
 
 
