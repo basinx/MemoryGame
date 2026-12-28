@@ -250,6 +250,7 @@ If you need time accuracy down to the nanosecond what might you use (acronym)?, 
 VNC uses what protocol?, Remote Frame Buffer, Virtual Network Computing (VNC) uses the Remote Frame Buffer (RFB) protocol to remotely control another computer; it transmits the graphical screen updates from the server to the client and sends keyboard and mouse input from the client to the server.
 What type of management uses the same network that carries regular data traffic?,In-Band,In-Band Management refers to managing network devices using the same network that carries regular data traffic; it allows administrators to configure and monitor devices remotely over the network; as opposed to Out-of-Band Management which uses a separate dedicated management channel.
 Your site's public key & other info hashed then signed by a CA is called?,Digital Certificate,The CA uses its own private key to sign the certificate; the website uses its own public/private key pair for authentication and historically could use RSA for session key establishment; modern TLS typically uses ephemeral Diffie-Hellman to establish shared secrets for symmetric encryption.
+The process of managing the permissions and access to data is referred to as (Acronym)?, IAM, Identity and Access Management (IAM) is the process of managing user identities and their access to resources; it involves authentication; authorization; and auditing to ensure that only authorized users can access specific data or systems.
 
 
 
