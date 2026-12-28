@@ -255,6 +255,7 @@ Allowing or disallowing access based on a users location is called?, Geofencing,
 what 802 is wireless/wired/authenticated?, 11/3/1X, IEEE 802.11 is the standard for wireless networking (Wi-Fi); IEEE 802.3 is the standard for wired Ethernet networking; IEEE 802.1X is the standard for port-based network access control and authentication.
 What family of directory service standards was developed by ITU-T and ISO/IEC?,X.500,ITU-T is the Telecommunication Standardization Sector of the International Telecommunication Union; X.500 defines directory service standards; LDAP was originally developed as a lightweight alternative to the X.500 Directory Access Protocol (DAP).
 An X.500 string including the Common Name and all additional attributes is called a?, Distinguished Name, A Distinguished Name (DN) is a unique identifier for an entry in an X.500 directory; it includes the Common Name (CN) and other attributes such as Organizational Unit (OU); Organization (O); and Country (C); it provides a hierarchical structure for identifying entries in the directory.
+Uses XML and a seperate authentication/identity authority to provide single sign-on and federated identity management (acronym)?, SAML, Security Assertion Markup Language (SAML) is an XML-based framework that enables single sign-on (SSO) and federated identity management; it allows users to authenticate with one identity provider and access multiple service providers without needing to log in separately.
 
 
 
