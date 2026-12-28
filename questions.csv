@@ -252,6 +252,7 @@ What type of management uses the same network that carries regular data traffic?
 Your site's public key & other info hashed then signed by a CA is called?,Digital Certificate,The CA uses its own private key to sign the certificate; the website uses its own public/private key pair for authentication and historically could use RSA for session key establishment; modern TLS typically uses ephemeral Diffie-Hellman to establish shared secrets for symmetric encryption.
 The process of managing the permissions and access to data is referred to as (Acronym)?, IAM, Identity and Access Management (IAM) is the process of managing user identities and their access to resources; it involves authentication; authorization; and acounting (AAA) to ensure that only authorized users can access specific data or systems.
 Allowing or disallowing access based on a users location is called?, Geofencing, Geofencing is a security technique that allows or disallows access to resources based on a user's geographic location; it uses GPS; IP address; or other location data to enforce access policies and enhance security.
+what 802 is wireless/wired/authenticated?, 11/3/1X, IEEE 802.11 is the standard for wireless networking (Wi-Fi); IEEE 802.3 is the standard for wired Ethernet networking; IEEE 802.1X is the standard for port-based network access control and authentication.
 
 
 
