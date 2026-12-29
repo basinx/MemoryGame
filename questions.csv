@@ -262,6 +262,7 @@ Fake systems designed to lure/trap attackers (smaller version/entire virtual net
 A weakness in a system/Something that exploits a weakness?, Vulnerability/Threat, A vulnerability is a weakness or flaw in a system that can be exploited by attackers to gain unauthorized access or cause harm. A threat is any potential danger that could exploit a vulnerability and compromise the security of a system.
 Acronym representing the fundamentals of security?, CIA, The CIA triad represents the fundamentals of security: Confidentiality (ensuring that information is accessible only to those authorized to have access); Integrity (maintaining the accuracy and completeness of data); and Availability (ensuring that authorized users have access to information and resources when needed).
 Rules about where information is actually stored is refered to as?, Data Localization, Data Localization refers to regulations and policies that dictate where data must be stored and processed; often requiring that data about a country's citizens or residents be stored within that country's borders; it can impact cloud services and cross-border data transfers.
+European Union regulation that protects personal data and privacy for individuals within the EU (acronym)?, GDPR, General Data Protection Regulation (GDPR) is a European Union regulation that protects personal data and privacy for individuals within the EU; it establishes strict rules for data collection; processing; storage; and transfer; and imposes significant penalties for non-compliance.
 
 
 
