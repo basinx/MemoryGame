@@ -267,6 +267,7 @@ Acronym for the standard that defines the security requirements for payment card
 the standard that defines VLAN tagging in Ethernet frames; which is what makes VLAN trunking possible in most modern networks, 802.1Q, IEEE 802.1Q is the standard that defines VLAN tagging in Ethernet frames; it allows multiple VLANs to be carried over a single physical link between switches or other network devices; enabling VLAN trunking and inter-VLAN communication.
 Acronym for a system used to monitor and control large-scale; geographically distributed industrial processes?,SCADA,Supervisory Control and Data Acquisition (SCADA) is a type of Industrial Control System (ICS) that collects data from remote sensors and devices; provides real-time monitoring; and enables centralized supervisory control of industrial processes and critical infrastructure.
 Umbrella term for hardware and software used to monitor or control physical devices; equipment; processes and infrastructure. (encompasses ICS), OT, Operational Technology (OT) refers to the hardware and software systems used to monitor and control physical devices; processes; and infrastructure in industrial environments such as electric grids; traffic control systems; manufacturing plants; and other critical infrastructure.
+Windows similar command to the linux 'dig'?, nslookup, The Windows command 'nslookup' is similar to the Linux command 'dig'; both are used to query DNS servers for information about domain names; IP addresses; and other DNS records; allowing users to troubleshoot and verify DNS configurations.
 
 
 
