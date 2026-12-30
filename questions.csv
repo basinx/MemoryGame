@@ -273,6 +273,8 @@ Disabling trunk negotiation on switches helps prevent what type of attack?,VLAN 
 DTP Meaning?, Dynamic Trunking Protocol, Dynamic Trunking Protocol (DTP) is a Cisco proprietary protocol used to negotiate trunking on a switch port; it allows switches to automatically configure trunk links between each other; however; it can be a security risk if not properly managed; as it may allow unauthorized devices to form trunk links and access multiple VLANs.
 A type of attack that requires 2 switches; an active native vlan and 'force native vlan tagging' to be off?, Double Tagging, Double tagging is a VLAN hopping attack that requires two switches; an active native VLAN; and the 'force native VLAN tagging' feature to be disabled; it allows an attacker to send packets with two VLAN tags; tricking the switch into forwarding the packet to a different VLAN than intended.
 The first 3 bytes of a MAC address is refered to as (acronym)?, OUI, Organizationally Unique Identifier (OUI) is the first 3 bytes (24 bits) of a MAC address; it identifies the manufacturer or vendor of the network device; the remaining 3 bytes are assigned by the manufacturer to uniquely identify the device (serial number).
+Term for what a switch does if it receives a frame with an unknown destination MAC address?, Flooding, 'Unknown unicast flooding' is the behavior of a switch when it receives a frame with a destination MAC address that is not in its MAC address table; goes to all ports in same VLAN except the port it was received on; different than broadcast (FF:FF:FF:FF:FF:FF)
+
 
 
 
