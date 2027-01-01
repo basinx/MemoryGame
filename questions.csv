@@ -275,6 +275,10 @@ A feature that will examine all DHCP requests and will only allow responses if t
 Thing that makes it much harder to do Shoulder Surfing?, Privacy Filter, A privacy filter is a physical screen or film that can be applied to a monitor or device display; it narrows the viewing angle so that only the person directly in front of the screen can see the content clearly; it helps prevent shoulder surfing and protects sensitive information from prying eyes.
 Unauthorized person coming through a door after you: Without consent/With your consent?, Tailgating/Piggybacking, Tailgating is when an unauthorized person follows an authorized person through a secure entry point without consent; it is a security breach that can lead to unauthorized access. Piggybacking is similar but occurs with the consent of the authorized person; it still poses a security risk as it allows unauthorized access.
 Terms for physical gates that can prevent tailgating and piggybacking?, Vestibule/Airlock, A vestibule or airlock is a physical security feature that consists of two sets of doors or gates; it creates a controlled entry space that prevents tailgating and piggybacking; only allowing one person to enter at a time after proper authentication.
-
+malware concealed within an installer package for software that appears to be legitimate, Trojan, The malware will be installed alongside the program and execute with the same privileges.
+Malware that replicates between processes in system memory rather than files on disk (no human needed), Worm, Worms can also exploit vulnerable client/server software to spread between hosts in a network. Differs from virus in that they can act automatically.
+malicious code that uses the host’s scripting environment, Fileless Malware, As it may be disguised as script instructions or a document file rather than an executable image file; this type of malware can be harder to detect.
+Another name for malware that implements a Backdoor, Remote Access Trojan, RAT: threat actor must establish a connection from the compromised host to a command and control (C2 or C&C) host or network
+Malware that mess with browser; let on cookies; change search; bad pages?, Spyware, Also may monitor local app activity; take screens; use recording devices or redirect to spoofy sites.
 
 
